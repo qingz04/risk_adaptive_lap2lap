@@ -1,0 +1,40 @@
+Wrote:
+${PROJECT_ROOT}/research_report/tables/e037_matched_lap_comparison.csv
+${PROJECT_ROOT}/research_report/tables/e037_local_corridor_comparison.csv
+${PROJECT_ROOT}/research_report/tables/e037_gain_update_segments_273_289.csv
+${PROJECT_ROOT}/research_report/tables/e037_update_mechanism_summary.csv
+${PROJECT_ROOT}/research_report/figures/e037_matched_learning_and_tracking.png
+${PROJECT_ROOT}/research_report/figures/e037_local_gain_ablation_corridor.png
+Lap summary:
+E033 M5 1 169.810s P95=0.761m mean_v=34.11m/s RMSE=3.194m/s
+E033 M5 2 168.180s P95=0.738m mean_v=34.45m/s RMSE=3.030m/s
+E033 M5 3 167.430s P95=0.747m mean_v=34.61m/s RMSE=2.949m/s
+E034 fixed 1 169.620s P95=0.714m mean_v=34.16m/s RMSE=3.172m/s
+E034 fixed 2 169.810s P95=0.721m mean_v=34.11m/s RMSE=3.219m/s
+E034 fixed 3 169.670s P95=0.698m mean_v=34.15m/s RMSE=3.220m/s
+E035 M5 repeat 1 169.570s P95=0.734m mean_v=34.17m/s RMSE=3.172m/s
+E035 M5 repeat 2 168.290s P95=0.767m mean_v=34.44m/s RMSE=3.031m/s
+E035 M5 repeat 3 167.610s P95=0.730m mean_v=34.57m/s RMSE=2.966m/s
+E036 gain .40 1 169.630s P95=0.745m mean_v=34.14m/s RMSE=3.154m/s
+E037 gain .15 1 169.600s P95=0.762m mean_v=34.16m/s RMSE=3.140m/s
+E037 gain .15 2 161.100s P95=0.958m mean_v=35.97m/s RMSE=3.445m/s
+E037 gain .15 3 162.940s P95=1.000m mean_v=35.56m/s RMSE=3.445m/s
+Local corridor:
+{'arm': 'E033 M5', 'run_id': 'E033-TrackingConditionedHistory-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 2, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 178, 'actual_mean_mps': 23.210198455981995, 'reference_mean_mps': 23.16892653904604, 'abs_lateral_p95_m': 0.601824164390564, 'abs_lateral_max_m': 0.6030232906341553}
+{'arm': 'E033 M5', 'run_id': 'E033-TrackingConditionedHistory-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 2, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 89, 'actual_mean_mps': 22.758048496889263, 'reference_mean_mps': 21.63778420780482, 'abs_lateral_p95_m': 0.5869972705841064, 'abs_lateral_max_m': 0.5995498299598694}
+{'arm': 'E033 M5', 'run_id': 'E033-TrackingConditionedHistory-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 3, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 173, 'actual_mean_mps': 23.679997493765946, 'reference_mean_mps': 23.196666397800335, 'abs_lateral_p95_m': 0.6793834447860718, 'abs_lateral_max_m': 0.6821090579032898}
+{'arm': 'E033 M5', 'run_id': 'E033-TrackingConditionedHistory-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 3, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 87, 'actual_mean_mps': 23.492306172162635, 'reference_mean_mps': 22.077428817749023, 'abs_lateral_p95_m': 0.6601007044315338, 'abs_lateral_max_m': 0.6645023226737976}
+{'arm': 'E034 fixed', 'run_id': 'E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 2, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 177, 'actual_mean_mps': 23.146463480372887, 'reference_mean_mps': 23.131709524467166, 'abs_lateral_p95_m': 0.5819621682167053, 'abs_lateral_max_m': 0.585185706615448}
+{'arm': 'E034 fixed', 'run_id': 'E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 2, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 94, 'actual_mean_mps': 22.242012612363126, 'reference_mean_mps': 21.14411163330078, 'abs_lateral_p95_m': 0.7724875807762146, 'abs_lateral_max_m': 0.773377537727356}
+{'arm': 'E034 fixed', 'run_id': 'E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 3, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 174, 'actual_mean_mps': 22.7804508428464, 'reference_mean_mps': 23.13949122374085, 'abs_lateral_p95_m': 0.6454815983772277, 'abs_lateral_max_m': 0.6481168270111084}
+{'arm': 'E034 fixed', 'run_id': 'E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 3, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 90, 'actual_mean_mps': 22.524277771843803, 'reference_mean_mps': 21.14411163330078, 'abs_lateral_p95_m': 0.6491132020950318, 'abs_lateral_max_m': 0.6507171392440796}
+{'arm': 'E035 M5 repeat', 'run_id': 'E035-M5-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 2, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 173, 'actual_mean_mps': 23.04503960140868, 'reference_mean_mps': 23.171709005543264, 'abs_lateral_p95_m': 0.7656521201133728, 'abs_lateral_max_m': 0.7698016166687012}
+{'arm': 'E035 M5 repeat', 'run_id': 'E035-M5-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 2, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 90, 'actual_mean_mps': 22.579733488294814, 'reference_mean_mps': 21.650012334187824, 'abs_lateral_p95_m': 0.6461027771234512, 'abs_lateral_max_m': 0.6473560929298401}
+{'arm': 'E035 M5 repeat', 'run_id': 'E035-M5-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 3, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 170, 'actual_mean_mps': 23.72418956756592, 'reference_mean_mps': 23.189340176301844, 'abs_lateral_p95_m': 0.6778272688388824, 'abs_lateral_max_m': 0.6829776763916016}
+{'arm': 'E035 M5 repeat', 'run_id': 'E035-M5-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 3, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 86, 'actual_mean_mps': 23.43868690313295, 'reference_mean_mps': 22.109004198118697, 'abs_lateral_p95_m': 0.6685257256031036, 'abs_lateral_max_m': 0.6705856323242188}
+{'arm': 'E036 gain .40', 'run_id': 'E036-RiskAdaptive-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 2, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 160, 'actual_mean_mps': 25.77892235517502, 'reference_mean_mps': 27.417788112163542, 'abs_lateral_p95_m': 2.050018310546875, 'abs_lateral_max_m': 2.0543646812438965}
+{'arm': 'E036 gain .40', 'run_id': 'E036-RiskAdaptive-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-001', 'lap': 2, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 59, 'actual_mean_mps': 25.29179249779653, 'reference_mean_mps': 23.097552444975253, 'abs_lateral_p95_m': 2.935592484474182, 'abs_lateral_max_m': 2.997025728225708}
+{'arm': 'E037 gain .15', 'run_id': 'E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 2, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 170, 'actual_mean_mps': 23.92187069163603, 'reference_mean_mps': 25.222864038803998, 'abs_lateral_p95_m': 1.5574261724948884, 'abs_lateral_max_m': 1.5653167963027954}
+{'arm': 'E037 gain .15', 'run_id': 'E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 2, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 85, 'actual_mean_mps': 23.981835713106044, 'reference_mean_mps': 22.669892860861385, 'abs_lateral_p95_m': 1.480427861213684, 'abs_lateral_max_m': 1.4818623065948486}
+{'arm': 'E037 gain .15', 'run_id': 'E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 3, 's_start_m': 2200.0, 's_end_m': 2240.0, 'samples': 170, 'actual_mean_mps': 24.076027802860036, 'reference_mean_mps': 24.78869723151712, 'abs_lateral_p95_m': 1.6010687589645385, 'abs_lateral_max_m': 1.6106441020965576}
+{'arm': 'E037 gain .15', 'run_id': 'E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002', 'lap': 3, 's_start_m': 2280.0, 's_end_m': 2300.0, 'samples': 89, 'actual_mean_mps': 23.352869548154683, 'reference_mean_mps': 21.602004211940123, 'abs_lateral_p95_m': 1.8674653053283692, 'abs_lateral_max_m': 1.8737430572509766}

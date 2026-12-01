@@ -1,0 +1,15 @@
+run_id: "E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001"
+status: PREREGISTERED
+created_at: "2026-11-28T13:20:00-05:00"
+simulator: "PAIRSim 8.3.4; one visible GUI instance required"
+run_directory: "${PROJECT_ROOT}/runs/E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001"
+track: "Monza Low-Poly"
+vehicle: "AV24/IAC"
+scenario: "Default; Hot Start; visible-GUI GREEN required"
+treatment: "Exact E034 fixed-profile/no-learning repeat"
+valid_laps_planned: 3
+warmup_lap: "one invalid warm-up lap; learner disabled; no stored writes"
+external_monitor: "lateral 3m; warning 2m; stability risk .50 above 5m/s; telemetry timeout 12s; unchanged"
+incident_speed_ceiling_sha256: "a8df05fa5a38fbc32e000593084261a82e21a6570b511ca161af922da79d75b1"
+expected_topics: 16
+notes: "Do not copy historical screenshots or data into this run. Preserve any invalid attempt and do not adjust settings after motion."

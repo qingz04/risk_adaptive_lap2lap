@@ -1,0 +1,24 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1795895378.038832979] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1795895378.039562841] [rosbag2_recorder]: Listening for topics...
+[INFO] [1795895378.039573714] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1795895378.039627102] [rosbag2_recorder]: Recording...
+[INFO] [1795895380.345246188] [rosbag2_recorder]: Subscribed to topic '/l2l/attribution'
+[INFO] [1795895380.345610072] [rosbag2_recorder]: Subscribed to topic '/l2l/env_constraint'
+[INFO] [1795895380.346128097] [rosbag2_recorder]: Subscribed to topic '/l2l/lap_summary'
+[INFO] [1795895380.346823864] [rosbag2_recorder]: Subscribed to topic '/l2l/memory_update'
+[INFO] [1795895380.347625133] [rosbag2_recorder]: Subscribed to topic '/l2l/risk'
+[INFO] [1795895380.348155573] [rosbag2_recorder]: Subscribed to topic '/l2l/speed_profile_update'
+[INFO] [1795895380.448874092] [rosbag2_recorder]: Subscribed to topic '/l2l/speed_profile'
+[INFO] [1795895380.449142596] [rosbag2_recorder]: Subscribed to topic '/l2l/track_position'
+[INFO] [1795895380.449428927] [rosbag2_recorder]: Subscribed to topic '/l2l/v_cmd'
+[INFO] [1795895380.449742096] [rosbag2_recorder]: Subscribed to topic '/vehicle_inputs'
+[INFO] [1795895497.990538346] [rosbag2_recorder]: Subscribed to topic '/COM/ins_twist'
+[INFO] [1795895498.192352026] [rosbag2_recorder]: Subscribed to topic '/novatel_bottom/fix'
+[INFO] [1795895498.192715419] [rosbag2_recorder]: Subscribed to topic '/novatel_bottom/imu/data'
+[INFO] [1795895498.293875375] [rosbag2_recorder]: Subscribed to topic '/powertrain_data'
+[INFO] [1795895498.294267339] [rosbag2_recorder]: Subscribed to topic '/vehicle_data'
+[INFO] [1795895498.294521608] [rosbag2_recorder]: Subscribed to topic '/race_control'
+[INFO] [1795895498.294531124] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1795896269.094034297] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1795896269.095552910] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1795896269.095584772] [rosbag2_recorder]: Recording stopped

@@ -1,0 +1,13 @@
+cat: ${PROJECT_ROOT}/runs/E040-RiskAdaptive-FeasibilitySeparated-Monza-20261128-001/setup/runner.pid: No such file or directory
+usage: monza_safety_monitor.py [-h] --window WINDOW --runner-pid RUNNER_PID
+                               [--threshold THRESHOLD] [--warning WARNING]
+                               [--telemetry-timeout TELEMETRY_TIMEOUT]
+                               [--startup-grace STARTUP_GRACE] [--v-max V_MAX]
+                               [--cap-tolerance CAP_TOLERANCE]
+                               [--ignore-profile-cap]
+                               [--max-valid-lap-p95-lateral MAX_VALID_LAP_P95_LATERAL]
+                               [--stability-risk-stop-threshold STABILITY_RISK_STOP_THRESHOLD]
+                               [--stability-min-speed-mps STABILITY_MIN_SPEED_MPS]
+                               [--stop-after-valid-laps STOP_AFTER_VALID_LAPS]
+                               --out OUT
+monza_safety_monitor.py: error: argument --runner-pid: invalid int value: ''

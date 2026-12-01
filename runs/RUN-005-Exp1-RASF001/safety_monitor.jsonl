@@ -1,0 +1,5 @@
+{"event": "monitor_ready", "threshold_m": 3.0, "warning_m": 2.0, "max_valid_laps": 3, "profile_cap_stop_enabled": false, "startup_grace_s": 90.0, "max_lap_p95_m": 0.0, "time_utc": "2026-11-28T19:24:39.428148+00:00"}
+{"event": "valid_lap_complete", "lap": 1, "valid_laps_observed": 1, "lap_time_s": 169.20985412597656, "p95_abs_lateral_m": 0.7571702003479004, "offtrack_events": 0, "time_utc": "2026-11-28T19:30:45.672603+00:00"}
+{"event": "valid_lap_complete", "lap": 2, "valid_laps_observed": 2, "lap_time_s": 161.70986938476562, "p95_abs_lateral_m": 1.0488566160202026, "offtrack_events": 0, "time_utc": "2026-11-28T19:33:27.382455+00:00"}
+{"event": "valid_lap_complete", "lap": 3, "valid_laps_observed": 3, "lap_time_s": 161.6300811767578, "p95_abs_lateral_m": 0.9910404682159424, "offtrack_events": 0, "time_utc": "2026-11-28T19:36:09.012525+00:00"}
+{"event": "planned_endpoint", "lap": 3, "valid_laps_completed": 3, "stop_after_valid_laps": 3, "time_utc": "2026-11-28T19:36:09.012566+00:00"}

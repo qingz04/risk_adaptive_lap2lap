@@ -1,0 +1,7 @@
+{
+  "run_dir": "${PROJECT_ROOT}/runs/E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-002",
+  "lap_summaries": 4,
+  "memory_updates": 4,
+  "exported_topics": 16,
+  "missing_topics": []
+}

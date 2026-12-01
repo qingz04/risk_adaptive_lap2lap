@@ -1,0 +1,7 @@
+status: PREREGISTERED
+track: Monza-LowPoly
+vehicle: AV24/IAC
+valid_lap_target: 3
+hard_lateral_stop_m: 3.0
+hard_stability_risk: 0.50
+telemetry_timeout_s: 12

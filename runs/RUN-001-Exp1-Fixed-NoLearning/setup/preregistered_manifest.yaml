@@ -1,0 +1,8 @@
+execution_id: E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-002
+status: PREREGISTERED
+run_directory: ${PROJECT_ROOT}/runs/E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-002
+candidate: Fixed initial profile / no learning
+source_experiment: E033-TrackingConditionedHistory-ISSE002-MonzaLowPoly-20261128-001
+update_rule: fixed
+memory_policy: fixed
+planned_valid_laps: 3

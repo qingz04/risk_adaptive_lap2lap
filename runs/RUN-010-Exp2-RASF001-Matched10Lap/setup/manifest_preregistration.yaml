@@ -1,0 +1,13 @@
+experiment_id: E065
+run_id: E065-RASF001-MatchedProfile-10Lap-Frozen-Monza-20261128-001
+candidate_id: RA-SF-001-FROZEN
+status: preregistered_pending_visible_gui_run
+created_local: 2026-11-28 America/Indiana/Indianapolis
+question: Ten-lap frozen RA-SF-001 matched-profile run after E062 data-integrity gate.
+source_experiments: [E040, E041, E042, E062, E064]
+protocol: {warmup_laps: 1, scored_laps: 10, independent_repetitions: 1, fixed_horizon_before_outcomes: true, initial_speed_mps: 15.0, segment_length_m: 8.0, post_envelope_kinematic_projection: true}
+learner: {rule: risk_adaptive, memory_policy: selective, target: 0.50, epsilon: 0.02, log_gain: 0.15, low_risk_log_gain: 0.15, low_risk_threshold: 0.20, tracking_trend_gate_m: 0.02, min_samples: 8, lateral_target_m: 0.75, use_warmup_lap: false}
+shared_stack: {track: Monza-LowPoly, scenario: Default, vehicle: AV24-IAC, v_min_mps: 5.0, v_max_mps: 75.0, downshift_rpm: 1800, incident_ceiling_sha256: a8df05fa5a38fbc32e000593084261a82e21a6570b511ca161af922da79d75b1, lateral_guard_m: 3.0, warning_m: 2.0, stability_risk_stop: 0.50, stability_min_speed_mps: 5.0, telemetry_timeout_s: 12.0}
+validity: Match initial profile at CSV precision; healthy in-motion topic rates; export all 16 topics; retain censored runs.
+primary_outcomes: [lap_time_series, cumulative_10_lap_time, completion, lateral_p95_max_warning, speed_tracking_rmse, actual_speed, memory_update, safety_events, topic_rates]
+analysis_status: pending

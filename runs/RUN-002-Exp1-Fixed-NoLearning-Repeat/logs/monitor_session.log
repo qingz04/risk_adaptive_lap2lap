@@ -1,0 +1,1 @@
+[ERROR] [1795891175.612064337] [monza_lateral_safety_guard]: SAFETY/TELEMETRY STOP: {'event': 'planned_endpoint', 'lap': 3, 'valid_laps_completed': 3, 'stop_after_valid_laps': 3, 'time_utc': '2026-11-28T18:39:34.719732+00:00'}

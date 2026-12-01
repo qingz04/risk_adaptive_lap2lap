@@ -1,0 +1,20 @@
+run_id: "E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002"
+status: COMPLETED_PLANNED_ENDPOINT
+created_at: "2026-11-28T12:09:13-05:00"
+simulator: PAIRSim 8.3.4; one visible GUI instance required
+run_directory: "${PROJECT_ROOT}/runs/E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002"
+source_revision: "7d9919b961dd4b6d263fcfc7b4d976c5c9bde2ff"
+source_dirty: true
+launch_command_file: launch_command.txt
+record_command_file: record_command.txt
+raw_bag: bag/live
+gui_preflight: setup/gui_preflight.png
+interventions: interventions.jsonl
+completed_at: "2026-11-28T17:21:24.415923Z"
+track: "Monza Low-Poly"
+scenario: "Default / AV24-IAC / Hot Start / Drive then confirmed GREEN"
+valid_laps: 3
+lap_times_s: [169.6001, 161.1004, 162.9396]
+quality_screen: "all whole-lap lateral P95 <= 1.20 m; zero off-track; no monitor warning or stop"
+topics_exported: "16/16"
+notes: "Planned three-valid-lap endpoint; safety monitor paused at endpoint. Runner SIGINT was sent only after the planned pause to finalize bag/export. No thresholds changed."

@@ -1,0 +1,27 @@
+run_id: "E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-002"
+status: COMPLETED_PLANNED_ENDPOINT_CONTROL_REPEAT
+created_at: "2026-11-28T13:27:10-05:00"
+simulator: PAIRSim 8.3.4; one visible GUI instance required
+run_directory: "${PROJECT_ROOT}/runs/E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-002"
+source_revision: "7d9919b961dd4b6d263fcfc7b4d976c5c9bde2ff"
+source_dirty: true
+launch_command_file: launch_command.txt
+record_command_file: record_command.txt
+raw_bag: bag/live
+gui_preflight: setup/gui_preflight.png
+interventions: interventions.jsonl
+track: Monza Low-Poly
+scenario: Default / AV24-IAC / Hot Start / visible-GUI GREEN
+candidate: Frozen initial velocity profile; update_rule=fixed; memory_policy=fixed
+matched_reference: E034 fixed-profile/no-learning
+centerline_sha256: d60aa0477f0dd11983478ae725b2e20bae64961bb18ed7a8caaad186f4887588
+incident_speed_ceiling_sha256: a8df05fa5a38fbc32e000593084261a82e21a6570b511ca161af922da79d75b1
+valid_laps_planned: 3
+external_monitor: lateral 3m; warning 2m; stability risk .50 above 5m/s; telemetry timeout 12s; unchanged
+warmup: one excluded lap; 724/724 WARMUP bins; zero memory writes
+valid_attempt: true
+valid_laps_completed: 3
+invalid_attempt: false
+termination: "external monitor reached the preregistered planned endpoint after scored lap 3 and paused the visible simulator"
+outcome: "169.7997/169.7600/169.5503 s; cumulative 509.1100 s; lateral P95 0.7047/0.7292/0.7153 m; zero off-track, monitor warnings or pre-endpoint stops; 16/16 topics exported; all 724-bin memory snapshots have exactly zero delta"
+notes: "live-001 retained invalid before Drive. This live-002 is the valid attempt; all controls and thresholds frozen."

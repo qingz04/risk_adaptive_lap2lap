@@ -1,0 +1,62 @@
+{
+  "experiment_id": "E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001",
+  "candidate": "Frozen initial velocity profile; no lap-to-lap learner writes",
+  "live_run_started": false,
+  "update_rule": "fixed",
+  "memory_policy": "fixed",
+  "learner": {
+    "history_length": 3,
+    "eta_up_mps": 0.3,
+    "eta_down_mps": 1.5,
+    "history_risk_trend_lambda": 2.0,
+    "history_speed_error_scale_mps": 1.0,
+    "history_loc_drop_mps": 1.5,
+    "history_max_step_up_mps": 1.5,
+    "history_max_step_down_mps": 5.0,
+    "history_tracking_reference_m": 1.2
+  },
+  "track": "Monza-LowPoly",
+  "centerline_sha256": "d60aa0477f0dd11983478ae725b2e20bae64961bb18ed7a8caaad186f4887588",
+  "vehicle": "AV24/IAC",
+  "controller": "frozen Pure Pursuit + speed PID/feedforward + stability governor",
+  "initial_speed_mps": 15.0,
+  "curvature_accel_mps2": 8.0,
+  "segment_length_m": 8.0,
+  "memory_min_mps": 5.0,
+  "memory_max_mps": 75.0,
+  "downshift_rpm": 1800.0,
+  "incident_speed_ceiling_file": "setup/incident_speed_ceiling.json",
+  "incident_speed_ceiling_sha256": "a8df05fa5a38fbc32e000593084261a82e21a6570b511ca161af922da79d75b1",
+  "post_envelope_kinematic_projection": true,
+  "projection_a_max_mps2": 8.0,
+  "projection_float32_reserve_mps2": 0.001,
+  "stability_guard": {
+    "enabled": true,
+    "risk_threshold": 0.18,
+    "min_speed_mps": 15.0,
+    "start_distance_m": 16.0,
+    "horizon_m": 48.0,
+    "base_factor": 0.92,
+    "max_reduction": 0.2
+  },
+  "external_monitor": {
+    "lateral_stop_m": 3.0,
+    "warning_m": 2.0,
+    "stability_stop": 0.5,
+    "stability_min_speed_mps": 5.0,
+    "telemetry_timeout_s": 12.0,
+    "stop_after_valid_laps": 3,
+    "max_full_lap_lateral_p95_m": 1.2
+  },
+  "predicted_mechanism": "With no learner writes, any lap-time trend is due to warm-up/state evolution or runtime safety interventions; compare against E033 M5.",
+  "primary_endpoints": [
+    "valid lap times and cumulative time",
+    "actual/reference speed and speed tracking RMSE",
+    "global and local lateral P95/max",
+    "dynamic, feasibility, sideslip and yaw signals",
+    "memory update distribution and cap/projection invariants",
+    "recovery, safety events, topic frequency and export completeness",
+    "zero persistent learning writes; profile changes only if the shared runtime stability governor intervenes"
+  ],
+  "purpose": "three-valid-lap visible-GUI no-learning control matched to E033 runtime stack"
+}

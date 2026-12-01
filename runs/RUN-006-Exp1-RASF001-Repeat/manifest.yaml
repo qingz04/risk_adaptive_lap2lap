@@ -1,0 +1,13 @@
+run_id: "E041-RiskAdaptive-FeasibilitySeparated-ExactRepeat-Monza-20261128-001"
+status: COMPLETED_PLANNED_ENDPOINT_SCREEN_PASS_WITH_BRIEF_POST_ENDPOINT_PAUSE_DELAY
+created_at: "2026-11-28T14:49:37-05:00"
+simulator: PAIRSim 8.3.4; one visible GUI instance required
+run_directory: "${PROJECT_ROOT}/runs/E041-RiskAdaptive-FeasibilitySeparated-ExactRepeat-Monza-20261128-001"
+source_revision: "7d9919b961dd4b6d263fcfc7b4d976c5c9bde2ff"
+source_dirty: true
+launch_command_file: launch_command.txt
+record_command_file: record_command.txt
+raw_bag: bag/live
+gui_preflight: setup/gui_preflight.png
+interventions: interventions.jsonl
+notes: "Preregistered 1 warm-up + 3 scored-lap exact repeat completed. Monitor recorded planned_endpoint after lap 3. The simulator paused shortly after a lap-4-start event; no lap-4 summary is included. Wrapper signal did not stop the isolated ROS launch group, so after confirming GUI pause the launch group and recorder were stopped with SIGINT and the bag was exported manually. Export: 16/16 topics, no missing topics. See analysis/EXPERIMENT_041_ANALYSIS.md; raw tail retained."

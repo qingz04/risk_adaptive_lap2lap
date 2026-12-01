@@ -1,0 +1,6 @@
+run_id: E071-OriginalRiskAdaptive015-MatchedProfile-10Lap-IndependentRepeat2-Monza-20261129-001
+status: PREREGISTERED_PENDING_VISIBLE_GUI_RUN
+algorithm: Original RiskAdaptive 0.15 restored from E037/E038 snapshot
+shared_protocol: E065-E068 matched profile / zero-write warm-up / frozen controller / thresholds
+scored_valid_laps: 10
+independent_repeat_group: E069(censored)-E070-E071

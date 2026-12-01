@@ -1,0 +1,3 @@
+PRE-RUN SETUP ATTEMPT 1
+No ROS learning nodes were launched and no vehicle motion occurred.
+Both background monitor commands failed because logs/ did not yet exist; retry follows after creating standard run subdirectories.

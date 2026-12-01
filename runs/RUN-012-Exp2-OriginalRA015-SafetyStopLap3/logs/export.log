@@ -1,0 +1,7 @@
+{
+  "run_dir": "${PROJECT_ROOT}/runs/E069-OriginalRiskAdaptive015-MatchedProfile-10Lap-Monza-20261129-001-live-002",
+  "lap_summaries": 3,
+  "memory_updates": 3,
+  "exported_topics": 16,
+  "missing_topics": []
+}

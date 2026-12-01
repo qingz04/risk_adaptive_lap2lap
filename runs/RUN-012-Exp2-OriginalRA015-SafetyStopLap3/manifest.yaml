@@ -1,0 +1,13 @@
+run_id: "E069-OriginalRiskAdaptive015-MatchedProfile-10Lap-Monza-20261129-001-live-002"
+status: SAFETY_OR_TELEMETRY_CENSORED
+created_at: "2026-11-29T10:37:55-05:00"
+simulator: PAIRSim 8.3.4; one visible GUI instance required
+run_directory: "${PROJECT_ROOT}/runs/E069-OriginalRiskAdaptive015-MatchedProfile-10Lap-Monza-20261129-001-live-002"
+source_revision: "7d9919b961dd4b6d263fcfc7b4d976c5c9bde2ff"
+source_dirty: true
+launch_command_file: launch_command.txt
+record_command_file: record_command.txt
+raw_bag: bag/live
+gui_preflight: setup/gui_preflight.png
+interventions: interventions.jsonl
+notes: "Fill in track, scenario, parameters, and planned laps before motion. Keep failures and raw data."

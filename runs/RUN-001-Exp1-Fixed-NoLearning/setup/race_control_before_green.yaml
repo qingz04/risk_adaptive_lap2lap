@@ -1,0 +1,16 @@
+header:
+  stamp:
+    sec: 1795880856
+    nanosec: 666499840
+  frame_id: ''
+base_to_car_heartbeat: 0
+track_flag: 3
+veh_flag: 0
+veh_rank: 0
+lap_count: 0
+lap_distance: 0.0
+round_target_speed: 0
+laps: 0
+lap_time: 0.0
+time_stamp: 0.0
+---

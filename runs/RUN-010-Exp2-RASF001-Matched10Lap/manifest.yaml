@@ -1,0 +1,13 @@
+run_id: "E065-RASF001-MatchedProfile-10Lap-Frozen-Monza-20261128-001"
+status: COMPLETED_PLANNED_ENDPOINT
+created_at: "2026-11-28T23:20:02-05:00"
+simulator: PAIRSim 8.3.4; one visible GUI instance required
+run_directory: "${PROJECT_ROOT}/runs/E065-RASF001-MatchedProfile-10Lap-Frozen-Monza-20261128-001"
+source_revision: "7d9919b961dd4b6d263fcfc7b4d976c5c9bde2ff"
+source_dirty: true
+launch_command_file: launch_command.txt
+record_command_file: record_command.txt
+raw_bag: bag/live
+gui_preflight: setup/gui_preflight.png
+interventions: interventions.jsonl
+notes: "Completed 10/10 scored RA-SF-001 laps on frozen shared stack after zero-write warm-up; E062-style timing/distance integrity passed. GUI foreground, one PAIRSim, 16/16 topics exported. Warning peak below pause threshold; no off-track or safety censoring. See analysis/INTEGRITY_AUDIT.md. A short post-endpoint tail is excluded from scored metrics; all raw data retained."

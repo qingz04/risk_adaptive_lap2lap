@@ -1,0 +1,12 @@
+{"event": "monitor_ready", "threshold_m": 3.0, "warning_m": 2.0, "max_valid_laps": 10, "profile_cap_stop_enabled": false, "startup_grace_s": 90.0, "max_lap_p95_m": 0.0, "time_utc": "2026-11-29T04:57:47.587173+00:00"}
+{"event": "valid_lap_complete", "lap": 1, "valid_laps_observed": 1, "lap_time_s": 169.66973876953125, "p95_abs_lateral_m": 0.7563822865486145, "offtrack_events": 0, "time_utc": "2026-11-29T05:03:50.643436+00:00"}
+{"event": "valid_lap_complete", "lap": 2, "valid_laps_observed": 2, "lap_time_s": 169.20997619628906, "p95_abs_lateral_m": 0.7410470843315125, "offtrack_events": 0, "time_utc": "2026-11-29T05:06:39.853458+00:00"}
+{"event": "valid_lap_complete", "lap": 3, "valid_laps_observed": 3, "lap_time_s": 167.29005432128906, "p95_abs_lateral_m": 0.7742980122566223, "offtrack_events": 0, "time_utc": "2026-11-29T05:09:27.143498+00:00"}
+{"event": "valid_lap_complete", "lap": 4, "valid_laps_observed": 4, "lap_time_s": 165.02001953125, "p95_abs_lateral_m": 0.7754637598991394, "offtrack_events": 0, "time_utc": "2026-11-29T05:12:12.164194+00:00"}
+{"event": "valid_lap_complete", "lap": 5, "valid_laps_observed": 5, "lap_time_s": 163.95030212402344, "p95_abs_lateral_m": 0.7954694628715515, "offtrack_events": 0, "time_utc": "2026-11-29T05:14:56.113777+00:00"}
+{"event": "valid_lap_complete", "lap": 6, "valid_laps_observed": 6, "lap_time_s": 163.04965209960938, "p95_abs_lateral_m": 0.809317409992218, "offtrack_events": 0, "time_utc": "2026-11-29T05:17:39.163473+00:00"}
+{"event": "valid_lap_complete", "lap": 7, "valid_laps_observed": 7, "lap_time_s": 163.04005432128906, "p95_abs_lateral_m": 0.7944920063018799, "offtrack_events": 0, "time_utc": "2026-11-29T05:20:22.204095+00:00"}
+{"event": "valid_lap_complete", "lap": 8, "valid_laps_observed": 8, "lap_time_s": 162.36001586914062, "p95_abs_lateral_m": 0.899893045425415, "offtrack_events": 0, "time_utc": "2026-11-29T05:23:04.563615+00:00"}
+{"event": "valid_lap_complete", "lap": 9, "valid_laps_observed": 9, "lap_time_s": 162.80006408691406, "p95_abs_lateral_m": 0.8123195171356201, "offtrack_events": 0, "time_utc": "2026-11-29T05:25:47.364202+00:00"}
+{"event": "valid_lap_complete", "lap": 10, "valid_laps_observed": 10, "lap_time_s": 162.50015258789062, "p95_abs_lateral_m": 0.816287100315094, "offtrack_events": 0, "time_utc": "2026-11-29T05:28:29.863789+00:00"}
+{"event": "planned_endpoint", "lap": 10, "valid_laps_completed": 10, "stop_after_valid_laps": 10, "time_utc": "2026-11-29T05:28:29.863850+00:00"}

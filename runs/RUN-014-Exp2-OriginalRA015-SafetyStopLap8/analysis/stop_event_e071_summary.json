@@ -1,0 +1,17 @@
+{
+  "stop_event_utc": "2026-11-29T16:56:29.166551+00:00",
+  "stop_s_m": 3450.165,
+  "lap": 8,
+  "n_samples_3s": 60,
+  "speed_mean_mps": 53.02433706919352,
+  "speed_min_mps": 50.01992416381836,
+  "abs_beta_max_rad": 0.12064692378044128,
+  "abs_yaw_rate_max_radps": 1.1823278665542603,
+  "lateral_p95_m": 0.6056244641542434,
+  "lateral_max_abs_m": 0.6501635909080505,
+  "r_stability_max": 0.43472883105278015,
+  "r_tracking_max": 0.01690850779414177,
+  "v_cmd_minus_actual_mean_mps": 1.242957560221354,
+  "brake_fraction_mean": 0.04246171502136877,
+  "throttle_fraction_mean": 0.5157227999220292
+}

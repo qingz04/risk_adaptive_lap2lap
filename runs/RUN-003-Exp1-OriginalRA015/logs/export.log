@@ -1,0 +1,7 @@
+{
+  "run_dir": "${PROJECT_ROOT}/runs/E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002",
+  "lap_summaries": 4,
+  "memory_updates": 4,
+  "exported_topics": 16,
+  "missing_topics": []
+}

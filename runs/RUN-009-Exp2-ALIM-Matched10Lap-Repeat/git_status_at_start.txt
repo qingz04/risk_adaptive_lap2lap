@@ -1,0 +1,201 @@
+ M experiment_status.md
+ D runs/E0-LVMS-001/driving.png
+ D runs/E0-LVMS-001/ev_lap_summary.yaml
+ D runs/E0-LVMS-001/ev_memory_update.yaml
+ D runs/E0-LVMS-001/health.json
+ D runs/E0-LVMS-001/lap_summary.csv
+ D runs/E0-LVMS-001/manifest.yaml
+ D runs/E0-LVMS-001/stack.log
+ D runs/E0-LVMS-001/verify.png
+ D runs/lvms_learn_001/v_mem/lap_001.csv
+ D runs/monza_center_001/metadata.yaml
+ D runs/monza_learn_001/v_mem/lap_001.csv
+ D runs/monza_learn_001/v_mem/lap_002.csv
+ D runs/monza_learn_001/v_mem/lap_003.csv
+ M tools/sim_gui/01_launch_and_capture.sh
+ M tools/sim_gui/02_start_sim.sh
+ M tools/sim_gui/lib.sh
+ M workspace/src/experiment_manager/README.md
+ M workspace/src/experiment_manager/launch/learning.launch.py
+ M workspace/src/experiment_manager/package.xml
+ M workspace/src/experiment_manager/setup.py
+ M workspace/src/l2l_msgs/msg/EnvConstraint.msg
+ M workspace/src/l2l_msgs/msg/MemoryUpdate.msg
+ M workspace/src/l2l_msgs/msg/RiskReport.msg
+ M workspace/src/l2l_msgs/msg/RunState.msg
+ M workspace/src/l2l_msgs/msg/SpeedProfile.msg
+ M workspace/src/lvms_control/lvms_control/follower.py
+ M workspace/src/racing_measurement/racing_measurement/measurement_node.py
+ M workspace/src/racing_reference/data/monza_center.csv
+ M workspace/src/racing_reference/racing_reference/reference_node.py
+ M workspace/src/racing_reference/racing_reference/track.py
+ M workspace/src/speed_optimizer/README.md
+ M workspace/src/speed_optimizer/speed_optimizer/optimizer_node.py
+ M workspace/src/state_machine/state_machine/attribution_node.py
+?? instructions.md
+?? log/
+?? output/
+?? research_report/
+?? runs/ALIM-ControllerCurvatureFeasible-MonzaLowPoly-20261127-001/
+?? runs/ALIM-ControllerFixed15-MonzaLowPoly-20261127-001/
+?? runs/ALIM-Monza-A2-0p40-20261111-015/
+?? runs/ALIM-Monza-Kappa12-Smoothed-20261111-017/
+?? runs/ALIM-Monza-Kappa12-Smoothed-Retry-20261111-018/
+?? runs/ALIM-Monza-Kappa12-StartLocal-20261111-019/
+?? runs/ALIM-Monza-KappaWindow12-20261111-016/
+?? runs/ALIM-Monza-KappaWindow16-20261111-014/
+?? runs/ALIM-Monza-PreviewBrake10-20261111-011/
+?? runs/ALIM-Monza-PreviewBrake7-20261111-013/
+?? runs/ALIM-Monza-PreviewBrake8-20261111-012/
+?? runs/ALIM-MonzaLowPoly-a2-045-error065-20261124-017/
+?? runs/ALIM-MonzaLowPoly-attribution-gate-transfer050-20261126-001/
+?? runs/ALIM-MonzaLowPoly-baseline-newcsv-20261124-001/
+?? runs/ALIM-MonzaLowPoly-baseline-newcsv-20261124-002/
+?? runs/ALIM-MonzaLowPoly-baseline-newcsv-20261124-003/
+?? runs/ALIM-MonzaLowPoly-baseline-newcsv-20261124-004/
+?? runs/ALIM-MonzaLowPoly-baseline-newcsv-20261124-005/
+?? runs/ALIM-MonzaLowPoly-baseline-newcsv-README.md
+?? runs/ALIM-MonzaLowPoly-baseline-repeat-20261110-010/
+?? runs/ALIM-MonzaLowPoly-fixed-profile-gear-control-4000-20261127-001/
+?? runs/ALIM-MonzaLowPoly-fixed-profile-gear-diagnostic-20261127-001/
+?? runs/ALIM-MonzaLowPoly-fixed-profile-gear-repeat-1800-20261127-001/
+?? runs/ALIM-MonzaLowPoly-fixed-profile-gear-repeat-4000-20261127-001/
+?? runs/ALIM-MonzaLowPoly-fuzzy-baseline-20261110-001/
+?? runs/ALIM-MonzaLowPoly-fuzzy-baseline-20261110-002/
+?? runs/ALIM-MonzaLowPoly-fuzzy-baseline-20261110-003/
+?? runs/ALIM-MonzaLowPoly-fuzzy-baseline-20261110-004/
+?? runs/ALIM-MonzaLowPoly-fuzzy-baseline-20261110-005/
+?? runs/ALIM-MonzaLowPoly-gentle-guard-baseline-20261110-009/
+?? runs/ALIM-MonzaLowPoly-matched-gear1800-20261127-001/
+?? runs/ALIM-MonzaLowPoly-matched-gear1800-20261127-002/
+?? runs/ALIM-MonzaLowPoly-matched-gear1800-repeat-20261127-001/
+?? runs/ALIM-MonzaLowPoly-matched-gear1800-repeat-retry-20261127-001/
+?? runs/ALIM-MonzaLowPoly-paper-faithful-20lap-20261124-009/
+?? runs/ALIM-MonzaLowPoly-paper-faithful-roadwheel-20261124-008/
+?? runs/ALIM-MonzaLowPoly-paperstyle-nogate-newcsv-20261124-006/
+?? runs/ALIM-MonzaLowPoly-paperstyle-nogate-newcsv-20261124-007/
+?? runs/ALIM-MonzaLowPoly-positive-ff-pilot-20261110-007/
+?? runs/ALIM-MonzaLowPoly-refined-guard-baseline-20261110-008/
+?? runs/ALIM-MonzaLowPoly-risk-guard-pilot-20261110-006/
+?? runs/ALIM-MonzaLowPoly-scaleaware-error050-20261124-013/
+?? runs/ALIM-MonzaLowPoly-scaleaware-error065-20261124-014/
+?? runs/ALIM-MonzaLowPoly-scaleaware-error065-20261124-015/
+?? runs/ALIM-MonzaLowPoly-scaleaware-error065-20261124-016/
+?? runs/ALIM-MonzaLowPoly-scaleaware-repeat050-20261124-018/
+?? runs/ALIM-MonzaLowPoly-scaleaware-repeat050-risk1-20261124-019/
+?? runs/ALIM-MonzaLowPoly-setup-audit-20261124.md
+?? runs/ALIM-MonzaLowPoly-transfer-a2-036-20261124-010/
+?? runs/ALIM-MonzaLowPoly-transfer-a2-036-lookahead-035-20261124-011/
+?? runs/ALIM-MonzaLowPoly-transfer-a2-045-20261124-012/
+?? runs/ALIM-MonzaLowPoly-transfer050-guarded-20261127-001/
+?? runs/ALIM-MonzaLowPoly-transfer050-guarded-20261127-002/
+?? runs/E018-CSRL002-MonzaLowPoly-screen-20261127-001/
+?? runs/E019-CSRL003-MonzaLowPoly-screen-20261127-001/
+?? runs/E020-CSRL004-MonzaLowPoly-screen-20261127-001/
+?? runs/E021-CSRL005-MonzaLowPoly-screen-20261127-001/
+?? runs/E022-CSRL005-repeat-MonzaLowPoly-20261127-001/
+?? runs/E023-CSRL006-warmup-capped-MonzaLowPoly-20261127-001/
+?? runs/E024-CSRL006-repeat-MonzaLowPoly-20261127-001/
+?? runs/E025-ISSE001-CSRL006-MonzaLowPoly-20261127-001/
+?? runs/E026-ISSE001-CSRL006-MonzaLowPoly-20261127-001/
+?? runs/E027-ISSE002-CSRL006-MonzaLowPoly-20261127-001/
+?? runs/E028-ISSE002-StartupGreenDiagnostic-MonzaLowPoly-20261127-001/
+?? runs/E029-ISSE002-DriveVerifiedStartup-MonzaLowPoly-20261127-001/
+?? runs/E030-PostEnvelopeProjection-ISSE002-MonzaLowPoly-20261127-001/
+?? runs/E031-ExecutionSupportWeighted-ISSE002-MonzaLowPoly-20261127-001/
+?? runs/E032-ExecutionSupportWeighted-Repeat-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E033-TrackingConditionedHistory-ISSE002-MonzaLowPoly-20261128-001-live-001/
+?? runs/E033-TrackingConditionedHistory-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-001/
+?? runs/E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001-live-002/
+?? runs/E034-FixedProfile-NoLearning-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E035-M5-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001/
+?? runs/E035-M5-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E036-RiskAdaptive-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-001/
+?? runs/E036-RiskAdaptive-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-001/
+?? runs/E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002/
+?? runs/E037-RiskAdaptive-Gain015-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E038-RiskAdaptive-Gain015-ExactRepeat-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-001/
+?? runs/E038-RiskAdaptive-Gain015-ExactRepeat-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001-live-002/
+?? runs/E038-RiskAdaptive-Gain015-ExactRepeat-Matched-NoWarmup-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-001/
+?? runs/E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001-live-002/
+?? runs/E039-FixedProfile-NoLearning-ExactRepeat-ISSE002-MonzaLowPoly-20261128-001/
+?? runs/E040-RiskAdaptive-FeasibilitySeparated-Monza-20261128-001/
+?? runs/E041-RiskAdaptive-FeasibilitySeparated-ExactRepeat-Monza-20261128-001/
+?? runs/E042-ALIM-MatchedProfile-10Lap-Monza-20261128-001/
+?? runs/E043-ALIM-3Lap-VelocityIntegrityRepeat-Monza-20261128-001/
+?? runs/E044-ALIM-3Lap-VelocityIntegrityRepeat-Monza-20261128-001/
+?? runs/E045-ALIM-3Lap-VelocityIntegrityRepeat-Monza-20261128-001/
+?? runs/E046-ALIM-3Lap-VelocityIntegrityRepeat-Monza-20261128-001/
+?? runs/E047-ALIM-3Lap-VelocityIntegrityRepeat-Monza-20261128-001/
+?? runs/E048-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-001/
+?? runs/E049-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-002/
+?? runs/E050-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-003/
+?? runs/E051-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-004/
+?? runs/E052-FlagControl-GUI-Calibration-Monza-20261128-001/
+?? runs/E053-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-005/
+?? runs/E054-FlagControl-WindowActivation-AB-Monza-20261128-001/
+?? runs/E055-GUI-Capture-Freshness-FlagMenu-Monza-20261128-001/
+?? runs/E056-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-006/
+?? runs/E057-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-007/
+?? runs/E058-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-008/
+?? runs/E059-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-009/
+?? runs/E060-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-010/
+?? runs/E061-ALIM-3Lap-StreamIntegrityRepeat-Monza-20261128-001/
+?? runs/E062-ALIM-Integrity-1Lap-Monza-20261128-001/
+?? runs/E063-ALIM-MatchedProfile-10Lap-IntegrityVerified-Monza-20261128-001/
+?? runs/E064-ALIM-MatchedProfile-10Lap-PostDaemonRecovery-Monza-20261128-001/
+?? runs/E065-RASF001-MatchedProfile-10Lap-Frozen-Monza-20261128-001/
+?? runs/E066-ALIM-MatchedProfile-10Lap-IntegrityRepeat-Monza-20261128-002/
+?? runs/E067-RASF001-MatchedProfile-10Lap-IndependentRepeat-Monza-20261129-001/
+?? runs/E068-ALIM-MatchedProfile-10Lap-IndependentRepeat-Monza-20261129-001/
+?? runs/Monza-RiskAdaptive-curvature-bootstrap-20261110-012/
+?? runs/Monza-RiskAdaptive-fastlearn-20261110-011/
+?? runs/Monza-RiskAdaptive-lateral-target-1m-20261111-014/
+?? runs/Monza-RiskAdaptive-lateral-target-1m-gain015-20261111-015/
+?? runs/Monza-RiskAdaptive-lateral-target-1m-gain015-repeat-20261111-016/
+?? runs/Monza-RiskAdaptive-matched-init-first-lap-update-20261111-013/
+?? runs/RiskAdaptive-MonzaLowPoly-lateralTarget050-gear1800-20261127-001/
+?? runs/RiskAdaptive-MonzaLowPoly-lateralTarget075-gear1800-20261127-001/
+?? runs/RiskAdaptive-MonzaLowPoly-lateralTarget075-repeat-gear1800-20261127-001/
+?? runs/RiskAdaptive-MonzaLowPoly-matched-currentpath-20261127-001/
+?? runs/RiskAdaptive-MonzaLowPoly-matched-currentpath-repeat-20261127-001/
+?? runs/RiskAdaptive-MonzaLowPoly-matched-gear1800-20261127-001/
+?? runs/alim_baseline/
+?? runs/analysis/
+?? runs/monza_baseline_report/
+?? runs/research_20261126/
+?? runs/setup-check-kappa-20261111/
+?? runs/setup-clean-smoothed-20261111-019/
+?? runs/setup-smoothed-monza-20261111-018/
+?? runs/setup-start-local-20261111-020/
+?? tmp/
+?? tools/audit_memory_invariants.py
+?? tools/audit_risk_adaptive_gate.py
+?? tools/compare_step_sizes.py
+?? tools/export_run.py
+?? tools/plot_monza_progress.py
+?? tools/replay_memory_policy_snapshot.py
+?? tools/replay_stability_guard.py
+?? tools/run_live_experiment.sh
+?? tools/sim_gui/README.md
+?? tools/sim_gui/automate_brake_actuator_change.py
+?? tools/sim_gui/automate_fcy_boundary.py
+?? tools/sim_gui/automate_green_flag_fast.py
+?? tools/sim_gui/automate_green_start.py
+?? tools/sim_gui/monza_safety_monitor.py
+?? tools/sim_gui/reference_setup_LVMS.png
+?? tools/sim_gui/reference_setup_MonzaLowPoly.png
+?? tools/sim_gui/verify_setup.py
+?? workspace/experiment_status.md
+?? workspace/src/experiment_manager/experiment_manager/flag_constraint_node.py
+?? workspace/src/racing_reference/data/monza_center.csv.before_start_chord_20261124.bak
+?? workspace/src/racing_reference/data/monza_center.csv.original_20261111.bak
+?? workspace/src/speed_optimizer/speed_optimizer/alimin.py
+?? workspace/src/speed_optimizer/speed_optimizer/risk_censored.py
+?? workspace/src/speed_optimizer/speed_optimizer/stability_guard.py
+?? workspace/src/speed_optimizer/test/test_alimin.py
+?? workspace/src/speed_optimizer/test/test_risk_censored.py
+?? workspace/src/speed_optimizer/test/test_stability_guard.py
