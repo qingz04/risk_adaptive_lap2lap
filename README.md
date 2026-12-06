@@ -5,6 +5,29 @@ risk-adaptive learner that updates a spatial velocity memory directly, and an
 acceleration-limit (ALIM) baseline. One code tree; every experiment arm is a
 config file.
 
+## Selected results
+
+PAIRSim with the AV-24 on Monza low-poly, 5788.3 m in 724 segments. Green flag
+of run E070; Full Course Yellow is set from this GUI by hand.
+
+![PAIRSim at the green flag](docs/figures/pairsim_monza_green_flag.png)
+
+All arms start from the same initial profile, so lap 1 is 169.5–170.0 s
+everywhere. The risk-adaptive arm reaches about 161 s after one update where
+ALIM at λ = 1.0 needs eight laps, but both drift upward afterwards and neither
+is converged at lap 10 — by then the RA run is not faster than ALIM at λ = 1.0.
+
+![Lap time evolution](docs/figures/lap_time_evolution.png)
+
+The channel set barely changes the first update in aggregate, but at segment 78
+it decides the run: tracking alone raises that corner from 10.76 to 14.18 m/s in
+one update, and both arms that rise were terminated in lap 2 at this segment.
+
+![Segment 78 memory by channel set](docs/figures/segment78_memory_by_channel_set.png)
+
+Three more figures, the runs behind each one and what these results do not
+support: [`docs/RESULTS.md`](docs/RESULTS.md).
+
 ## Quick start
 
 ```bash
@@ -72,7 +95,6 @@ through the SATURATED label.
 ```
 configs/      one YAML per arm; _extends pulls in common.yaml and a base
 data/         the incident speed ceiling the archived runs were launched with
-results/      one folder per setting: all 23 archived runs, plus the figures
 scripts/      run_experiment.py turns a config into a launch command
 tools/        monza_safety_monitor.py: the run protocol, outside ROS launch
 src/
@@ -98,10 +120,11 @@ false` covers the one ablation they were still useful for.
 
 ## Results
 
-`results/<arm>/` holds the archived runs of each setting, so a config sits next
-to what it produced. `results/README.md` gives the per-run lap counts and what
-ended each run, read back from the monitor logs — including that RA-T and RA-TS
-are one valid lap each.
+[`docs/RESULTS.md`](docs/RESULTS.md) shows the six figures, the runs behind each
+one, and the limits of what they support — including that RA-T and RA-TS reached
+one valid lap each. The per-run archive (23 runs: launch commands, resolved
+parameters, monitor logs, per-lap memory) is held outside this repository; each
+config's `_runs` key names the runs it reproduces.
 
 ## Reading the output
 
