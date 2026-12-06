@@ -7,8 +7,7 @@ config file.
 
 ## Selected results
 
-PAIRSim with the AV-24 on Monza low-poly, 5788.3 m in 724 segments. Green flag
-of run E070; Full Course Yellow is set from this GUI by hand.
+PAIRSim with the AV-24 on Monza low-poly.
 
 ![PAIRSim at the green flag](docs/figures/pairsim_monza_green_flag.png)
 
