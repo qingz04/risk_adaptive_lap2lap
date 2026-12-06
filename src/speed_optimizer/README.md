@@ -60,7 +60,7 @@ The instantaneous learning risk is the maximum over the selected channels.
 For each segment, the 95th percentile of this composite risk is calculated. An additional lateral tracking-quality term is included:
 
 $$
-R_{lat,i}=R^*\frac{e_{95,i}}{e^*}
+R_{lat,i}=R^{\ast}\frac{e_{95,i}}{e^{\ast}}
 $$
 
 $$
