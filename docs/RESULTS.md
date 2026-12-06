@@ -1,10 +1,12 @@
 # Selected results
 
-Six figures from the archived runs of this study. Every number behind them
+Nine figures from this study. Every number behind them
 comes from the per-lap records of runs that actually finished the lap being
 plotted; no lap is interpolated across a safety stop. The per-run archive is
 not distributed in this repository; each run is named in the figures and in the
-`_runs` key of the matching [`../configs/`](../configs) file.
+`_runs` key of the matching [`../configs/`](../configs) file. The three
+figures that are track geometry rather than run data regenerate from this
+repository alone.
 
 Sample sizes are small — one or two runs per setting — so the figures show what
 happened in these runs, not a significance claim.
@@ -66,16 +68,54 @@ the profiles end up, and the arms diverge sharply afterwards.
 
 ---
 
+## The corner that segment 78 is part of
+
+![Segment 78 on the track](figures/segment78_track_plan.png)
+
+Segment 78 covers s = 623.6–631.6 m of the recorded centre line, inside the
+first corner complex of the lap. The centre line is all the geometry there is:
+no track edge is recorded anywhere in the stack, so the 3 m and 6 m rings are
+the safety-monitor stop threshold and the configured `offtrack_lateral`, not
+kerbs.
+
+![Curvature around segment 78](figures/segment78_curvature.png)
+
+Segment 78's own curvature is κ = 0.0438 1/m, a 22.8 m radius. Its neighbours
+are tighter still: segments 77 and 81, at R = 14.5 m and 14.3 m, are the two
+tightest of the 724 segments on the lap, and segment 78 sits between them.
+
+![Curvature limit against the stored profile](figures/segment78_speed_limits.png)
+
+At 8 m/s² of lateral acceleration segment 78's own radius would allow
+13.51 m/s, but the 10.76 m/s it starts from is segment 77's limit, carried in
+by the friction-ellipse passes. So raising this one segment is not a free
+3.4 m/s: at the 14.19 m/s that was stored, the reference line alone asks for
+8.8 m/s², above the 8 m/s² the profile was built for, and 9.7 m/s² at the
+14.85 m/s the car was doing when the monitor stopped it. These three figures
+regenerate from this repository alone.
+
+---
+
 ## Where the channel set matters: segment 78
 
-![Segment 78 memory by channel set](figures/segment78_memory_by_channel_set.png)
+![Segment 78 channel ablation](figures/segment78_channel_ablation.png)
 
-Segment 78 is a slow corner (initial memory 10.76 m/s) and is where the
-aggregate picture above breaks down. Learning from tracking alone raises it to
-14.18 m/s in one update and tracking+stability to 13.07 m/s, while adding the
-actuator channel holds it and then lowers it slowly over ten laps. The two
-curves that rise stop at lap 1 because both runs were terminated in lap 2 — at
-this same segment.
+Every run enters that segment with the same stored 10.76 m/s. Learning from
+tracking alone raised it to 14.19 m/s in one update and tracking+stability to
+13.06 m/s; both runs were then stopped in the next lap at this very segment,
+3.04 m and 3.01 m off line. Every arm that also watches the actuator channel
+labels the segment UNSAFE instead, so the learner makes no decision there at
+all and the memory drifts down 0.33–0.41 m/s over ten laps.
+
+Panel B is that one update at each stage. Smoothing and the gradient limit
+nearly doubled the tracking-only request (+1.84 → +3.44 m/s), and on the UNSAFE
+arms they still pushed +0.82 to +1.01 m/s into the segment before the
+post-projection clamp took it back to zero — a change in stored velocity is not
+by itself a learning decision. Those four columns were logged only in the
+Experiment 2 runs.
+
+Both panels are read straight from the per-lap `v_mem` CSVs of the runs named
+in them; nothing is averaged or fitted.
 
 ---
 
