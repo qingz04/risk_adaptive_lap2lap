@@ -5,27 +5,42 @@ risk-adaptive learner that updates a spatial velocity memory directly, and an
 acceleration-limit (ALIM) baseline. One code tree; every experiment arm is a
 config file.
 
-## Selected results
+## Selected Results
 
-PAIRSim with the AV-24 on Monza low-poly.
+All experiments were conducted using PAIRSim with the
+AV-24 vehicle on the Monza circuit.
 
-![PAIRSim at the green flag](docs/figures/pairsim_monza_green_flag.png)
+![Simulation environment](docs/figures/pairsim_monza_green_flag.png)
 
-All arms start from the same initial profile, so lap 1 is 169.5–170.0 s
-everywhere. The risk-adaptive arm reaches about 161 s after one update where
-ALIM at λ = 1.0 needs eight laps, but both drift upward afterwards and neither
-is converged at lap 10 — by then the RA run is not faster than ALIM at λ = 1.0.
+### Learning Performance
+
+RA demonstrates faster initial velocity adaptation than
+the adapted ALIM baseline. However, its sustained performance
+advantage remains inconclusive, particularly when tracking
+accuracy and run completion are considered.
 
 ![Lap time evolution](docs/figures/lap_time_evolution.png)
 
-The channel set barely changes the first update in aggregate, but at segment 78
-it decides the run: tracking alone raises that corner from 10.76 to 14.18 m/s in
-one update, and both arms that rise were terminated in lap 2 at this segment.
+### Risk Channel Selection
 
-![Segment 78 memory by channel set](docs/figures/segment78_memory_by_channel_set.png)
+Different risk channel configurations produce different
+local velocity updates. The segment 78 case illustrates
+the importance of actuator feedback in restricting
+local speed increases.
 
-Three more figures, the runs behind each one and what these results do not
-support: [`docs/RESULTS.md`](docs/RESULTS.md).
+![Risk channel ablation](docs/figures/segment78_channel_ablation.png)
+
+### Current Limitations
+
+- Limited independent experimental trials.
+- No clear sustained performance advantage over tuned ALIM.
+- Complex interactions between learning rules, attribution
+  gates and velocity projection.
+- Further algorithm simplification and validation are needed.
+
+See [Experimental Results](docs/RESULTS.md) for detailed
+results and [Algorithm Specification](docs/ALGORITHM.md)
+for implementation details.
 
 ## Quick start
 
