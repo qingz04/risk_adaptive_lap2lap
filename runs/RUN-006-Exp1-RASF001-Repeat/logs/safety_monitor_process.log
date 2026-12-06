@@ -1,2 +1,0 @@
-kill: (172116): No such process
-[ERROR] [1795896174.605855176] [monza_lateral_safety_guard]: SAFETY/TELEMETRY STOP: {'event': 'planned_endpoint', 'lap': 3, 'valid_laps_completed': 3, 'stop_after_valid_laps': 3, 'time_utc': '2026-11-28T20:02:53.698532+00:00'}

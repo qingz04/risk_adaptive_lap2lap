@@ -1,0 +1,6 @@
+# Original RA: all four channels feed the learner and the UNSAFE test.
+_extends: [common.yaml, _ra_base.yaml]
+_runs: [E069-live002, E070, E071, E072]
+risk_channels_for_learning: tracking,stability,actuator,feasibility
+saturated_gate_enabled: true
+risk_adaptive_severe_uses_peak: true

@@ -1,0 +1,38 @@
+# Shared by every arm. Frozen across all reported runs.
+track: monza
+learning: true
+
+# Memory bounds and spatial resolution
+v_min: 5.0
+v_max: 75.0              # set above the circuit optimum so it never binds
+segment_length: 8.0
+initial_speed: 15.0
+
+# Shared velocity projection
+a_max_mps2: 8.0
+lambda_smooth: 0.2
+smooth_iterations: 3
+post_envelope_kinematic_projection: true
+
+# Learning gates
+learning_gates_enabled: true
+pre_event_buffer_m: 50.0
+saturated_soft_cap: true
+crash_settle_s: 3.0
+
+# Runtime stability governor (execution layer, identical across arms)
+stability_guard_enabled: true
+stability_guard_risk_threshold: 0.18
+stability_guard_min_speed_mps: 15.0
+stability_guard_start_distance_m: 16.0
+stability_guard_horizon_m: 48.0
+stability_guard_base_factor: 0.92
+stability_guard_max_reduction: 0.20
+
+# Controllers
+lookahead_gain_s: 0.45
+downshift_rpm: 1800.0
+positive_accel_feedforward_gain: 0.8
+positive_accel_feedforward_cap_pct: 20.0
+reference_a_brake_mps2: 6.0
+reference_curvature_window_m: 8.0

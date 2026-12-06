@@ -1,7 +1,0 @@
-{
-  "run_dir": "${PROJECT_ROOT}/runs/E065-RASF001-MatchedProfile-10Lap-Frozen-Monza-20261128-001",
-  "lap_summaries": 11,
-  "memory_updates": 11,
-  "exported_topics": 16,
-  "missing_topics": []
-}

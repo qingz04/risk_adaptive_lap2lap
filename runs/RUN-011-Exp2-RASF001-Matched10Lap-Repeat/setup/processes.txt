@@ -1,2 +1,0 @@
-Recorder PID: 36702
-Launch PID: 36737

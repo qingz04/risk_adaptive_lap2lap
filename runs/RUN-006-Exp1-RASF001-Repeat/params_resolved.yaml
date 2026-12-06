@@ -1,9 +1,0 @@
-
-# node: /flag_constraint
-/flag_constraint:
-  ros__parameters:
-    full_course_yellow_speed_mps: 10.0
-    full_course_yellow_value: 9
-    publish_rate_hz: 100.0
-    use_sim_time: false
-

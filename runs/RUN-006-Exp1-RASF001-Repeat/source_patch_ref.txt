@@ -1,2 +1,0 @@
-Patch SHA-256: fb3af5523acd8f945a34e392b19edc1da9e95cdf0ae478ea55fb648f1f00d199
-Path: source_patches/fb3af5523acd8f945a34e392b19edc1da9e95cdf0ae478ea55fb648f1f00d199.patch

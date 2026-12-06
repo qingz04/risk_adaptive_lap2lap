@@ -1,7 +1,0 @@
-{
-  "run_dir": "${PROJECT_ROOT}/runs/E064-ALIM-MatchedProfile-10Lap-PostDaemonRecovery-Monza-20261128-001",
-  "lap_summaries": 0,
-  "memory_updates": 0,
-  "exported_topics": 16,
-  "missing_topics": []
-}

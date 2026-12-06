@@ -1,2 +1,0 @@
-Patch SHA-256: 6ee7e353e0de9cff87cd0c4193f5a6a50ce55adc5b0e4a47807a3f2a26aa652b
-Path: source_patches/6ee7e353e0de9cff87cd0c4193f5a6a50ce55adc5b0e4a47807a3f2a26aa652b.patch

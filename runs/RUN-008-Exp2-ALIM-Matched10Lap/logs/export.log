@@ -1,7 +1,0 @@
-{
-  "run_dir": "${PROJECT_ROOT}/runs/E066-ALIM-MatchedProfile-10Lap-IntegrityRepeat-Monza-20261128-002",
-  "lap_summaries": 11,
-  "memory_updates": 11,
-  "exported_topics": 16,
-  "missing_topics": []
-}

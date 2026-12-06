@@ -1,0 +1,5 @@
+# ALIM lambda=1.5, aligned gain sweep: learning from the first scored lap.
+_extends: [common.yaml, _alim_base.yaml]
+_runs: [E074, E077]
+alim_learning_gain: 1.5
+alim_learning_start_lap: 1

@@ -1,0 +1,13 @@
+# ALIM baseline, values frozen across every ALIM arm.
+update_rule: alim_fuzzy
+initial_profile_curvature_accel_mps2: 0.0  # ALIM seeds from alim_initial_mps2
+alim_initial_mps2: 8.0
+alim_min_mps2: 1.0
+alim_max_mps2: 17.0
+alim_a1: 4.5
+alim_a2: 0.2666666667
+alim_error_scale: 0.5
+alim_buffer_s: 0.35
+alim_steering_ratio: 15.015
+alim_min_samples: 1
+alim_use_attribution_gate: false

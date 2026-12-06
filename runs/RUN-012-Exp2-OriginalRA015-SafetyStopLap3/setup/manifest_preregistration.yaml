@@ -1,7 +1,0 @@
-run_id: E069-OriginalRiskAdaptive015-MatchedProfile-10Lap-Monza-20261129-001-live-002
-status: PREREGISTERED_PENDING_VISIBLE_GUI_RUN
-algorithm: Original RiskAdaptive 0.15 restored from E037/E038 source
-shared_protocol: E065-E068 matched initial profile; zero-write warm-up; frozen common controller, envelopes and safety stops
-scored_valid_laps: 10
-independent_repeat_group: E069-E070
-startup: existing Drive then immediate GUI GREEN, verified on /race_control; invalid if delayed startup creates an unplanned valid lap or monitor event

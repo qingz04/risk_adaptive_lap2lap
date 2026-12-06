@@ -1,7 +1,0 @@
-{
-  "run_dir": "${PROJECT_ROOT}/runs/E070-OriginalRiskAdaptive015-MatchedProfile-10Lap-IndependentRepeat-Monza-20261129-001",
-  "lap_summaries": 11,
-  "memory_updates": 11,
-  "exported_topics": 16,
-  "missing_topics": []
-}

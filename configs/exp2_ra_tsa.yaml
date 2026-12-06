@@ -1,0 +1,6 @@
+# RA-TSA: tracking, stability and actuator; feasibility fully invisible.
+_extends: [common.yaml, _ra_base.yaml]
+_runs: [E083, E084-001, E084-R2]
+risk_channels_for_learning: tracking,stability,actuator
+saturated_gate_enabled: false
+risk_adaptive_severe_uses_peak: true

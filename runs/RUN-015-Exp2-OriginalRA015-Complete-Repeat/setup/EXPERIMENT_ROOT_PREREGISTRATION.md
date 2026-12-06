@@ -1,8 +1,0 @@
-# E072-OriginalRiskAdaptive015-MatchedProfile-10Lap-IndependentRepeat3-Monza-20261129-001 pre-registration
-
-- Treatment: exact historical E037/E038 RiskAdaptive learner restored from the captured E037 source snapshot; log gain 0.15, zero-write warm-up.
-- This is the final pre-registered completion attempt for the planned second independent ten-lap complete run. Earlier exact attempts E069 and E071 safety-censored at different track locations; E070 completed ten laps. If the unchanged monitor censors E072, preserve and analyze it, then stop additional Original RiskAdaptive runs.
-- No algorithm, controller, vehicle, initial-profile, track, physical constraint, monitor threshold, warm-up, or scoring-window change. No baseline modification.
-- Shared protocol: visible Monza Low-Poly PAIRSim 8.3.4, Default / AV24-IAC; same corrected centerline; same 724-bin initial profile (mean 39.4158542818 m/s; checksum declared in E065-E071 preregistration); 15 m/s initial speed; 8 m/s^2 curvature bootstrap; zero-write warm-up; 8 m bins; same Pure Pursuit + speed PID/feedforward, 1800 rpm downshift, same kinematic projection and runtime governor; unchanged 3 m lateral, 0.50 stability, and 12 s telemetry stop rules; 10 scored laps.
-- Run validity: GREEN before motion; visible GUI and one simulator; fresh monotonic INS/GNSS; ROS/sim timing and per-lap distance consistency; all 16 expected raw topics exported; preserve all failures.
-- Outcomes: lap times and cumulative at laps 3/5/10, speed tracking, lateral error, warning exposure, stops and integrity. This run is an independent repeat, not a parameter-tuning run.

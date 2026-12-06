@@ -1,0 +1,7 @@
+# ALIM lambda=1.0, learning from the second scored lap. These are the two runs
+# behind the reported lambda=1.0 ten-lap times; the later gain sweep starts one
+# lap earlier, so the two are not an isolated gain comparison.
+_extends: [common.yaml, _alim_base.yaml]
+_runs: [E064, E066, E068]
+alim_learning_gain: 1.0
+alim_learning_start_lap: 2

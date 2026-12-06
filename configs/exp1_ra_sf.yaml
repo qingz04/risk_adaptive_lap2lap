@@ -1,0 +1,8 @@
+# RA-SF: feasibility leaves the learner and the UNSAFE test but keeps its own
+# SATURATED route, and the severe level drops the lap peak. This is the pair of
+# switches that distinguishes RA-SF from RA-TSA.
+_extends: [common.yaml, _ra_base.yaml]
+_runs: [E065, E067]
+risk_channels_for_learning: tracking,stability,actuator
+saturated_gate_enabled: true
+risk_adaptive_severe_uses_peak: false

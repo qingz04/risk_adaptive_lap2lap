@@ -1,6 +1,0 @@
-LAUNCH ATTEMPT 1
-runner exited with code 2 before ROS startup because run_live_experiment.sh only adopts directories containing setup/ and no other top-level artifacts.
-No simulator motion occurred. The preregistered note was moved into setup/; retry follows.
-LAUNCH ATTEMPT 2
-runner again exited before ROS startup because empty bag/, logs/, v_mem/, and analysis/ were created before the runner began, while the adoption rule only permits setup/ as a top-level entry.
-No simulator motion occurred; empty runner-managed directories were removed for retry.

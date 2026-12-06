@@ -1,0 +1,14 @@
+# Risk-adaptive learner, values frozen across every RA arm.
+update_rule: risk_adaptive
+initial_profile_curvature_accel_mps2: 8.0
+initial_profile_speed_cap_mps: 75.0
+risk_adaptive_target: 0.50
+risk_adaptive_epsilon: 0.02
+risk_adaptive_log_gain: 0.15
+risk_adaptive_low_risk_log_gain: 0.15      # equal to nominal: the taper is inert
+risk_adaptive_low_risk_threshold: 0.20
+risk_adaptive_lateral_target_m: 0.75
+risk_adaptive_lateral_min_samples: 8
+risk_adaptive_min_samples: 8
+risk_adaptive_tracking_trend_gate_m: 0.02
+risk_adaptive_recovery_mps: 2.5

@@ -1,7 +1,0 @@
-{
-  "run_dir": "${PROJECT_ROOT}/runs/E041-RiskAdaptive-FeasibilitySeparated-ExactRepeat-Monza-20261128-001",
-  "lap_summaries": 4,
-  "memory_updates": 4,
-  "exported_topics": 16,
-  "missing_topics": []
-}

@@ -1,0 +1,6 @@
+# RA-T: tracking only.
+_extends: [common.yaml, _ra_base.yaml]
+_runs: [E081]
+risk_channels_for_learning: tracking
+saturated_gate_enabled: false
+risk_adaptive_severe_uses_peak: true

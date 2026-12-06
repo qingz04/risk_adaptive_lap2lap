@@ -1,4 +1,0 @@
-runner: functions.exec_command session_id=47651, PID=141000
-safety_monitor: functions.exec_command session_id=49647, PID=141746
-topic_rate_logger: functions.exec_command session_id=11173, PID=142000, tee PID=141998
-instrumentation_watchdog: functions.exec_command session_id=19881

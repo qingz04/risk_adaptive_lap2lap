@@ -1,3 +1,0 @@
-# Startup attempt 01 — GUI state mismatch (retained, excluded)
-
-At 14:50 local, `start_immediate_green.sh` was called while PAIRSim remained on Scenario Setup. Its helper expects the driving HUD, so its window-relative green-flag clicks did not select a flag; `/race_control` remained unavailable (`track_flag=None`) and the 8 s verification timed out. The visible screenshot is `gui_green_immediate.png`. No Drive click had occurred, no `/l2l/track_position` messages existed, and no vehicle motion or scored lap occurred. External monitor and topic-rate logger were running. Recovery is to press the visible Drive button, verify the dashboard and ROS topics, then restart/confirm the monitor before selecting GREEN.

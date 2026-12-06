@@ -1,0 +1,6 @@
+# RA-TS: tracking and stability.
+_extends: [common.yaml, _ra_base.yaml]
+_runs: [E082]
+risk_channels_for_learning: tracking,stability
+saturated_gate_enabled: false
+risk_adaptive_severe_uses_peak: true

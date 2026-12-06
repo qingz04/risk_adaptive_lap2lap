@@ -1,1 +1,0 @@
-Fresh GUI process, ready before motion. Immediate GREEN after visual confirmation of Drive screen is mandatory; leave no RED-flag rollout interval.

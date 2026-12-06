@@ -1,0 +1,18 @@
+# colcon
+build/
+install/
+log/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# live run output: keep the configs, not the telemetry.
+# scoped to runs/ so the archived logs under results/ stay tracked.
+runs/
+*.mcap
+*.db3
+*.jsonl.gz
+
+results/
