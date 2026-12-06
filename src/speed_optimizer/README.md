@@ -150,11 +150,3 @@ The stored velocity, commanded velocity and actual vehicle velocity are distinct
 | `stability_guard.py` | Runtime stability-related velocity intervention |
 
 Risk measurements and attribution classification are implemented in the `racing_measurement` and `state_machine` packages, respectively.
-
-## 5. Further Documentation
-
-- [Detailed algorithm specification](../../docs/ALGORITHM.md)
-- [Experimental configurations](../../configs/)
-- [Experimental results](../../docs/RESULTS.md)
-
-The current implementation is an experimental research framework. No formal convergence or closed-loop safety guarantee is claimed.
