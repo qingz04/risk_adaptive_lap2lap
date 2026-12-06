@@ -26,8 +26,7 @@ $$
 The acceleration limit is updated as:
 
 $$
-a_{lim,i}^{k+1}
-=\operatorname{clip}(a_{lim,i}^{k}+\lambda\Delta a_i,1,17)
+a_{lim,i}^{k+1}=\mathrm{clip}(a_{lim,i}^{k}+\lambda\Delta a_i,1,17)
 $$
 
 The updated acceleration limit is converted into a curvature-based velocity bound:
